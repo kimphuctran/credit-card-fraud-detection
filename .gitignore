@@ -4,3 +4,4 @@ __pycache__/
 runs/
 *.joblib
 creditcard.csv
+data/
